@@ -1,0 +1,185 @@
+/* --- New Single-Column Flow Layout --- */
+
+.projects-page {
+  width: 100%;
+  /* Padding: Top, Left/Right, Bottom */
+  padding: 40px 20px 80px 20px; 
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Centers the title and the card flow */
+  gap: 40px; /* Space between title and the flow */
+}
+
+.projects-page h2 {
+  font-size: 56px;
+  font-weight: 700;
+  letter-spacing: -3px;
+  line-height: 1.2;
+  text-align: center;
+  margin: 0;
+  color: #fff;
+  font-family: "Azeret Mono", monospace;
+}
+
+/* This is the new container for your cards */
+.projects-flow {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Centers the cards */
+  width: 100%;
+  gap: 40px; /* This creates the vertical space BETWEEN each card */
+}
+
+
+/* --- Your Project Card Styles (Adapted for Flow) --- */
+
+.project-card {
+  background: #222;
+  color: #fff;
+  border: 2px solid transparent;
+  border-radius: 20px;
+  padding: 24px;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.13);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start; /* Aligns content to the top (good for long text) */
+  align-items: center;
+  transition: 
+    border-color 0.3s cubic-bezier(0.4,0,0.2,1),
+    transform 0.3s cubic-bezier(0.4,0,0.2,1),
+    box-shadow 0.3s cubic-bezier(0.4,0,0.2,1);
+  cursor: pointer;
+  outline: none; 
+
+  /* This controls the width of your cards */
+  width: 85%; 
+  max-width: 1100px; /* Cards will be large and centered */
+}
+
+.project-card:hover,
+.project-card:focus-visible {
+  border-color: #00E60A;
+  transform: translateY(-12px); 
+  box-shadow: 0 12px 32px rgba(0, 230, 10, 0.15);
+}
+
+.project-card h3 {
+  margin: 0 0 12px 0;
+  font-size: 1.5rem;
+  letter-spacing: 1px;
+  text-align: center;
+  font-family: "Azeret Mono", monospace;
+}
+
+.project-card p {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #ddd;
+  text-align: center;
+  width: 90%; /* Stops text from touching the card edges */
+  line-height: 1.6; /* More readable for long text */
+}
+
+.project-image {
+  width: 90%; 
+  max-width: 700px;
+  height: auto; 
+  border-radius: 10px; 
+  margin-bottom: 20px;
+  border: 1px solid #444; 
+}
+
+/* --- MORE INFO Widget Styles (Unchanged) --- */
+.more-info {
+  margin-top: 12px;
+  font-size: 1rem;
+  color: #aaa;
+  text-align: center;
+  width: 90%;
+  opacity: 0;
+  max-height: 0;
+  overflow: hidden;
+  transition: all 0.4s ease;
+}
+
+.project-card:hover .more-info {
+  opacity: 1;
+  max-height: 200px;
+  margin-top: 16px;
+}
+
+
+/* --- Skill Widget Styles (Unchanged) --- */
+
+.skill-widget {
+  margin-top: 18px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+.skill-tag {
+  background: #00E60A;
+  color: #111;
+  padding: 6px 14px;
+  border-radius: 16px;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  box-shadow: 0 2px 8px rgba(0, 230, 10, 0.18);
+  transition: background 0.2s;
+  user-select: none;
+}
+
+.no-skills {
+  color: #bbb;
+  font-style: italic;
+  font-size: 1rem;
+}
+
+/* --- Expand on Click Feature --- */
+
+.project-card {
+  cursor: pointer;
+  transition: all 0.4s ease;
+}
+
+.more-info {
+  margin-top: 16px;
+  color: #ccc;
+  font-size: 1rem;
+  text-align: center;
+  width: 90%;
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: all 0.5s ease;
+  line-height: 1.6;
+}
+
+.project-card.expanded .more-info {
+  max-height: 600px; /* adjust for longer text */
+  opacity: 1;
+  margin-top: 20px;
+}
+
+/* Optional subtle scale animation */
+.project-card.expanded {
+  transform: scale(1.02);
+  box-shadow: 0 12px 32px rgba(0, 230, 10, 0.15);
+}
+
+
+
+/* --- Responsive Mobile Layout --- */
+
+@media (max-width: 768px) {
+  .projects-page h2 {
+    font-size: 40px; /* Smaller title on mobile */
+  }
+
+  .project-card {
+    width: 95%; /* Make cards a bit wider on mobile */
+  }
+}

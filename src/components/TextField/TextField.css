@@ -1,0 +1,68 @@
+
+.text-field-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 50px;
+  margin: 60px auto;
+  max-width: 600px;
+}
+
+.text-field-box {
+  padding: 10px;
+  border-radius: 20px;
+  width: 100%;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  font-size: 1.5rem;
+  color: #333;
+}
+
+/* TextField.css */
+
+.text-field-scroll-area {
+  height: 400px; /* Adjust as needed */
+  overflow-y: auto;
+  border: 5px solid #0e0e0e;
+  border-radius: 8px;
+  padding: 10px;
+  margin: 40px auto;
+  max-width: 600px;
+}
+
+.text-field-box {
+  margin-top: 20px;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.text-field-box h4 {
+  margin-top: 0;
+  color: #d40a0a;
+}
+
+.text-field-box p {
+  margin-bottom: 0;
+  color: #ab1111;
+}
+
+.spaced-textbox {
+  letter-spacing: 3em;          /* Space out the letters */
+  font-family: 'Arial', sans-serif; /* Clean, readable font */
+  font-size: 25px;                /* Comfortable font size */
+  padding: 10px 15px;             /* Internal spacing for better look */
+  border-radius: 6px;              /* Rounded corners */
+  color: #0a0a0a;                    /* Dark text color */
+  outline: none;                  /* Remove default outline */
+  transition: border-color 0.3s ease, box-shadow 0.3s ease; /* Smooth focus effect */
+  width: 250px;                   /* Fixed width for consistency */
+  box-sizing: border-box;  
+  margin-bottom: 20px;       /* Include padding and border in width */
+}
+
+.spaced-textbox:focus {
+  border-color: #007BFF;          /* Highlight border on focus */
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.5); /* Glow effect */
+}
+

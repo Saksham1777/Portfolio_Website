@@ -1,0 +1,76 @@
+/* Importing an aesthetic font (Outfit or Inter recommended) */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&display=swap');
+
+/* Header with glassmorphic vibe */
+.header {
+  display: flex;
+  background: #0d0d0d;
+  padding: 2rem 3rem;
+  padding-left: 1rem;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 15px 32px rgba(3, 240, 11, 0.4);
+  border-bottom: 1.5px solid #00E60A;
+   /*border-radius: 0 0 36px 36px; */
+  font-family: 'Outfit', sans-serif;
+}
+
+/* Modern, minimal heading */
+.header-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  background: linear-gradient(to right, #D8BFD8, #F3E5F5);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  text-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.logo-area {
+  width: 100px; /* Adjust as needed */
+  height: auto;
+  margin-right: 20px; /* Adds space between logo and other header content */
+  overflow: hidden;
+}
+
+
+
+/* Flex container for buttons */
+/* Header Buttons Container */
+.headerbuttons {
+  display: flex;
+  gap: 15px; /* Spaced by exactly 15px */
+  align-items: center;
+}
+
+/* Seamless Header Buttons */
+.headerbuttons button {
+  background: #00E60A; /* Matches the header exactly */
+  color: #EADFF6;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 12px;
+  font-family: 'Outfit', sans-serif;
+  font-weight: 600;
+  font-size: 1rem;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  text-transform: uppercase;
+}
+
+/* Subtle hover glow for interactivity */
+.headerbuttons button:hover {
+  background: rgba(255, 255, 255, 0.08); /* slight visual feedback */
+  transform: translateY(-2px);
+}
+
+/* Active click feedback */
+.headerbuttons button:active {
+  transform: scale(0.97);
+}

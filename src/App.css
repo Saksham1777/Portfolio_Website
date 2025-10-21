@@ -1,0 +1,72 @@
+/* Global reset */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* Page background */
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color:  #040505;
+  height: auto; /* Allows the page to be taller than the screen */
+  overflow-y: auto;
+}
+
+/* Flex wrapper that keeps header, content and footer stacked */
+.site-wrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Main application container */
+.App {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  color: #9345c8;
+  /*background: ; */
+  text-align: center;
+}
+
+/* Central column that shifts when a sidebar is hovered */
+.main-content {
+  flex: 1;
+  padding: 20px;
+  transition: margin-left 0.3s ease;
+}
+
+/* Example sidebar interaction */
+.sidebar:hover ~ .main-content {
+  margin-left: 200px;
+}
+
+/* CRA default helpers you kept */
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: #fff;
+}
+
+.App-link {
+  color: #9345c8;
+}
+
+/* Responsive tweaks */
+@media (max-width: 900px) {
+  .main-content { padding: 10px; }
+}
+
+@media (max-width: 600px) {
+  .main-content { padding: 5px; }
+}
